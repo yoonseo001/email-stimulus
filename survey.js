@@ -182,7 +182,7 @@ window.SURVEY = {
     questions: [
       { code: "MC1", type: "single", text: "Which best describes what happened when you applied the AI suggestion?",
         options: ["The AI replaced the existing draft with a revised version.", "The AI kept the existing draft unchanged and added new sentences after it.", "I am not sure."] },
-      { code: "MC2", type: "single", text: "Which information was the AI allowed to read when generating its suggestion?",
+      { code: "MC2", type: "single", text: "Which information was the AI allowed to access when generating its suggestion?",
         options: ["Only the current draft", "The current draft and the two previous emails", "I am not sure"] }
     ]
   },
